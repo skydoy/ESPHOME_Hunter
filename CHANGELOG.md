@@ -9,6 +9,11 @@ described in the [README](README.md); firmware versions below are independent of
 
 
 
+
+## [0.1.18] - 2026-12-11
+### Changed
+- ESPHome updated to 2026.11.3.
+
 ## [0.1.17] - 2026-12-03
 ### Changed
 - ESPHome updated to 2026.11.2.
@@ -140,7 +145,8 @@ described in the [README](README.md); firmware versions below are independent of
 ### Not yet verified
 - Not yet tested on a real board with this firmware. Please report how it goes in an issue.
 
-[Unreleased]: https://github.com/skydoy/ESPHOME_Hunter/compare/v0.1.17...HEAD
+[Unreleased]: https://github.com/skydoy/ESPHOME_Hunter/compare/v0.1.18...HEAD
+[0.1.18]: https://github.com/skydoy/ESPHOME_Hunter/compare/v0.1.17...v0.1.18
 [0.1.17]: https://github.com/skydoy/ESPHOME_Hunter/compare/v0.1.16...v0.1.17
 [0.1.16]: https://github.com/skydoy/ESPHOME_Hunter/compare/v0.1.15...v0.1.16
 [0.1.15]: https://github.com/skydoy/ESPHOME_Hunter/compare/v0.1.14...v0.1.15
